@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width-device-width, initial-scale=1.0">
+    <!--==================== Remixicons ====================-->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet"/>
+
+    <!--==================== Swiper ====================-->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+    <!--==================== CSS ====================-->
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Portfolio Website</title>
+</head>
+<body>
+    <!--==================== Header ====================-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li>
+                        <a href="#home" class="nav__link active-link">Hello</a>
+                    </li>
+
+                    <li>
+                        <a href="#services" class="nav__link">Services</a>
+                    </li>
+
+                    <li>
+                        <a href="#resume" class="nav__link">Resume</a>
+                    </li>
+
+                    <li>
+                        <a href="#skills" class="nav__link">Skills</a>
+                    </li>
+
+                    <li>
+                        <a href="#portfolio" class="nav__link">Portfolio</a>
+                    </li>
+
+                    <!-- <li>
+                        <a href="#blog" class="nav__link">Blog</a>
+                    </li>
+
+                    <li>
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li> -->
+                </ul>
+
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line"></i>
+                </div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="ri-menu-line"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!--==================== Main ====================-->
+    <main class="main">
+        <!--==================== Home ====================-->
+        <section class="home" id="home">
+            <div class="home__container container grid">
+                <img src="img/jane.jpg" alt="" class="home__img">
+
+                <div class="home__data">
+                    <h1 class="home__name">Nguyễn Nhựt Huy</h1>
+                    <p class="home__work">Frontend Developer, Data Engineer</p>
+                    <dl class="home__list">
+                        <dt>AGE:</dt>
+                        <dd>19</dd>
+                        <dt>PHONE:</dt>
+                        <dd>0394851590</dd>
+                        <dt>EMAIL:</dt>
+                        <dd>wjdbn7@gmail.com</dd>
+                        <dt>ADDRESS:</dt>
+                        <dd>935 HL2, Binh Tri Dong A, Binh Tan, TP.HCM</dd>
+                    </dl>
+                    <div class="home__socials">
+                        <a href="https://github.com/Sarvdryx" target="_blank" class="home__social-link">
+                            <i class="ri-github-fill"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/huy-nguy%E1%BB%85n-20b163380/" target="_blank" class="home__social-link">
+                            <i class="ri-linkedin-box-fill"></i>
+                        </a>
+                        <a href="https://www.facebook.com/light.sapphire/" target="_blank" class="home__social-link">
+                            <i class="ri-facebook-circle-fill"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--==================== Hello ====================-->
+        <section class="hello section container">
+            <h2 class="section__title">Hi!</h2>
+
+            <p class="hello__details text-lg">
+                I am a passionate Web Developer and Designer with a love for creating seamless digital experiences. With a strong foundation in coding and an eye for detail, I turn creative ideas into functional reality. I am always eager to learn new technologies and take on new challenges.I am a passionate Web Developer and Designer with a love for creating seamless digital experiences. With a strong foundation in coding and an eye for detail, I turn creative ideas into functional reality. I am always eager to learn new technologies and take on new challenges.
+            </p>
+
+            <a href="img/Huy-CV.pdf" class="button button--flex text-sm"><i class="ri-download-line"></i>DOWNLOAD CV</a>
+        </section>
+
+        <!--==================== Services ====================-->
+        <section class="services section container" id="services">
+            <h2 class="section__title">Services</h2>
+            <div class="services__container grid">
+                <div class="services__item">
+                    <div class="icon__box">
+                        <img src="img/web-design.png" alt="" class="services__icon">
+                        <div class="services__dot">
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+                    <h3 class="services__title text-lg">WEB-DESIGN</h3>
+                    <p class="services_detail">Crafting visually stunning and user-friendly interfaces. I focus on modern UI/UX principles to ensure your website not only looks professional but also provides an intuitive experience for every visitor.</p>
+                </div>
+
+                <div class="services__item">
+                    <div class="icon__box">
+                        <img src="img/laptop.png" alt="" class="services__icon">
+                        <div class="services__dot">
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+                    <h3 class="services__title text-lg">WEB-DEVELOPMENT</h3>
+                    <p class="services_detail">Building robust and high-performance websites. I transform designs into functional code using modern frameworks, ensuring responsiveness, speed, and seamless operation across all devices and browsers.</p>
+                </div>
+
+                <div class="services__item">
+                    <div class="icon__box">
+                        <img src="img/paint-palette.png" alt="" class="services__icon">
+                        <div class="services__dot">
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+                    <h3 class="services__title text-lg">CREATIVE DESIGN</h3>
+                    <p class="services_detail">Delivering unique visual identities and branding solutions. From logo design to digital graphics, I create compelling artistic elements that help your brand stand out and communicate its message effectively.</p>
+                </div>
+            </div>
+        </section>
+
+        <!--==================== Resume ====================-->
+        <section class="section container" id="resume">
+            <h2 class="section__title">Resume</h2>
+            <div class="resume__container grid">
+                <div class="resume__data">
+                    <h3 class="resume__title text-sm">EDUCATION</h3>
+                    
+                    <div class="resume__item">
+                        <h3 class="resume__subtitle text-sm">University of Science - VNUHCM</h3>
+                        <p class="resume__date text-sm">2024 - 2028</p>
+                        <p class="resume__description text-lg">Bachelor Information Technology</p>
+                    </div>
+
+                    <div class="resume__item">
+                        <h3 class="resume__subtitle text-sm">Nguyen Huu Canh High School</h3>
+                        <p class="resume__date text-sm">2021 - 2024</p>
+                        <p class="resume__description text-lg">Successfully completed the national high school curriculum with good academic standing. This period was crucial in shaping my career goals and preparing me for the rigorous environment of the University of Science.</p>
+                    </div>
+
+                    <div class="resume__item">
+                        <h3 class="resume__subtitle text-sm">Binh Tri Dong A Secondary School</h3>
+                        <p class="resume__date text-sm">2017 - 2021</p>
+                        <p class="resume__description text-lg"></p>
+                    </div>
+
+                    <div class="resume__item">
+                        <h3 class="resume__subtitle text-sm">Binh Tri Dong A Primary School</h3>
+                        <p class="resume__date text-sm">2012 - 2017</p>
+                        <p class="resume__description text-lg"></p>
+                    </div>
+                    
+                </div>
+
+                <div class="resume__data">
+                    <h3 class="resume__title text-sm">EMPLOYMENT</h3>
+                    <div class="resume__blank-wrapper">
+                        <p class="resume__blank">Will be update in the future</p>
+                    </div>           
+                </div>
+        </section>
+
+        <!--==================== Skills ====================-->
+        <section class="section container" id="skills">
+            <h2 class="section__title">Skills</h2>
+            <div class="skills__container grid">
+                <div class="skills__content">
+                    <h3 class="skills__title text-sm">FRONTEND</h3>
+
+                    <div class="skills__list grid">
+                        <div class="skills__data">
+                            <div class="skills__titles">
+                                <p class="skills__name text-sm">HTML</p>
+                                <span class="skills__number text-sm">70%</span>
+                            </div>
+
+                            <div class="skills__bar">
+                                <span class="skills__percentage" style="width: 70%"></span>
+                            </div>
+                        </div>
+
+                        <div class="skills__data">
+                            <div class="skills__titles">
+                                <p class="skills__name text-sm">CSS</p>
+                                <span class="skills__number text-sm">60%</span>
+                            </div>
+
+                            <div class="skills__bar">
+                                <span class="skills__percentage" style="width: 60%"></span>
+                            </div>
+                        </div>
+
+                        <div class="skills__data">
+                            <div class="skills__titles">
+                                <p class="skills__name text-sm">JavaScript</p>
+                                <span class="skills__number text-sm">40%</span>
+                            </div>
+
+                            <div class="skills__bar">
+                                <span class="skills__percentage" style="width: 40%"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__content">
+                    <h3 class="skills__title text-sm">PROGRAM LANGUAGE</h3>
+
+                    <div class="skills__list grid">
+                        <div class="skills__data">
+                            <div class="skills__titles">
+                                <p class="skills__name text-sm">C++</p>
+                                <span class="skills__number text-sm">80%</span>
+                            </div>
+
+                            <div class="skills__bar">
+                                <span class="skills__percentage" style="width: 80%"></span>
+                            </div>
+                        </div>
+
+                        <div class="skills__data">
+                            <div class="skills__titles">
+                                <p class="skills__name text-sm">Python</p>
+                                <span class="skills__number text-sm">70%</span>
+                            </div>
+
+                            <div class="skills__bar">
+                                <span class="skills__percentage" style="width: 70%"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--==================== Projects ====================-->
+        <section class="work section container" id="portfolio">
+            <h2 class="section__title">Work</h2>
+
+            <div class="project__categories">
+                <button class="category__btn text-xs active-work" data-filter="all">ALL</button>
+                <button class="category__btn text-xs" data-filter=".web">WEBSITES</button>
+                <button class="category__btn text-xs" data-filter=".software">SOFTWARE</button>
+            </div>
+            <div class="project__container grid">
+                <div class="project__item grid mix web">
+                    <img src="img/project-1.png" alt="" class="project__img">
+                    <div class="project__data">
+                        <h3 class="project__title text-lg">Smart Tourism</h3>
+                        <p class="project__description">A web-based platform designed to promote local tourism through culinary experiences. This application helps users discover authentic local cuisine, read reviews, and find top-rated destinations, all wrapped in a responsive and user-friendly interface.</p>
+                        <h4 class="project__stack text-xs">Used stack</h4>
+                        <ul class="tags text-sm">
+                            <li>html</li>
+                            <li>css</li>
+                            <li>javascript</li>
+                        </ul>
+                        <a href="https://github.com/Kirogheccode/ComputationalThinking" class="project__link text-sm">Link</a>
+                    </div>
+                </div>
+
+                <div class="project__item grid mix software">
+                    <img src="img/project-2.png" alt="" class="project__img">
+                    <div class="project__data">
+                        <h3 class="project__title text-lg">Tower Defense</h3>
+                        <p class="project__description">A classic 2D strategy game where players must defend their castle against waves of incoming enemies. Strategic planning is key as you build and upgrade towers along the path to stop the invasion before it reaches your base.</p>
+                        <h4 class="project__stack text-xs">Used stack</h4>
+                        <ul class="tags text-sm">
+                            <li>c++</li>
+                        </ul>
+                        <a href="https://github.com/Kirogheccode/ComputationalThinking" class="project__link text-sm">Link</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--==================== Testimonials ====================-->
+        <section class="testimonials section">
+            <div class="testimonial__bg">
+                <div class="testimonial__icon">
+                    <i class="ri-double-quotes-r"></i>
+                </div>
+
+                <div class="swiper testimonial__container container">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide testimonial__item">
+                            <h3 class="author__name text-lg">Lê Thị B</h3>
+                            <p class="author__project">
+                                Project: Smart Tourism
+                            </p>
+                            <div class="ruler"></div>
+                            <p class="testimonial__description text-lg">
+                                A brilliant take on modern tourism. This project isn't just a website; it’s a helpful companion for food lovers. The attention to detail in the UI and the logical flow of information demonstrate a high level of front-end development skill.
+                            </p>
+                        </div>
+
+                        <div class="swiper-slide testimonial__item">
+                            <h3 class="author__name text-lg">Nguyễn Văn A</h3>
+                            <p class="author__project">
+                                Project: Tower Defense
+                            </p>
+                            <div class="ruler"></div>
+                            <p class="testimonial__description text-lg">
+                                This Tower Defense game is incredibly engaging! The balance between strategic planning and enemy wave progression is perfectly tuned. I especially enjoyed the smooth animations and the challenging level design that kept me hooked for hours.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-button-next">
+                        <img src="img/arrow-next.svg" alt="">
+                    </div>
+                    <div class="swiper-button-prev">
+                        <img src="img/arrow-prev.svg" alt="">
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+        <p class="footer__copy">2025 Sarvdryx. All Rights Reserved</p>
+
+        <!--==================== Blog ====================-->
+        <!-- <section class="blog section container" id="blog">
+            <h2 class="section__title">Latest Posts</h2>
+
+            <div class="posts__container grid">
+                <div class="post__card">
+                    <img src="img/blog-1.png" alt="" class="post__img">
+
+                    <div class="post__content">
+                        <p class="post__date text-xs">December 28, 2025</p>
+                        <h3 class="post__title text-sm">HOW TO MAKE KATSUDON</h3>
+                        <p class="post__description text-sm">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veritatis a aliquam delectus aliquid ab, laboriosam sunt hic reiciendis rerum officiis provident sit, quam temporibus blanditiis dolorem dignissimos, deserunt libero! Eum.</p>
+                    </div>
+                </div>
+
+                <div class="post__card">
+                    <img src="img/blog-1.png" alt="" class="post__img">
+
+                    <div class="post__content">
+                        <p class="post__date text-xs">October 15, 2024</p>
+                        <h3 class="post__title text-sm">DSA - Sorting Algorithm</h3>
+                        <p class="post__description text-sm">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veritatis a aliquam delectus aliquid ab, laboriosam sunt hic reiciendis rerum officiis provident sit, quam temporibus blanditiis dolorem dignissimos, deserunt libero! Eum.</p>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!--==================== Contact ====================-->
+        <!-- <section class="contact section" id="contact">
+            <div class="contact__content container">
+                <h2 class="section__title">Get in touch</h2>
+
+                <div class="contact__container grid">
+                    <div class="contact__info">
+                        <dl class="contact__list">
+                            <dt>Phone:</dt>
+                            <dd>0394851590</dd>
+                            <dt>Ins:</dt>
+                            <dd>@melatoni.z</dd>
+                            <dt>Email:</dt>
+                            <dd>wjdbn7@gmail.com</dd>
+                        </dl>
+
+                        <ul class="contact__socials">
+                            <li>
+                                <a href="https://www.facebook.com/light.sapphire/" class="contact__social-link">Facebook</a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/Sarvdryx" class="contact__social-link">Github</a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/in/huy-nguy%E1%BB%85n-20b163380/" class="contact__social-link">Linkedin</a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/melatoni.z/" class="contact__social-link">Instagram</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="contact__form">
+                        <p class="contact__form-title">Or just write me a letter here</p>
+
+                        <form action="" id="contact-form">
+                            <div class="contact__input-div">
+                                <input type="text" 
+                                placeholder="Your name" 
+                                class="contact__input"
+                                id="contact-name">
+                            </div>
+
+                            <div class="contact__input-div">
+                                <input type="email" 
+                                placeholder="Your email" 
+                                class="contact__input"
+                                id="contact-email">
+                            </div>
+
+                            <div class="contact__input-div">
+                                <textarea placeholder="Type the message here"
+                                    class="contact__input"
+                                    id="message"
+                                    cols="30"                      
+                                    rows="10"></textarea>
+                            </div>
+
+                            <p class="contact__message text-sm"
+                            id="contact-message">
+                                Message
+                            </p>
+                            
+                            <button type="submit" class="button contact__button">SEND</button>
+                        </form>
+                        <p class="footer__copy">2025 Sarvdryx. All Rights Reserved</p>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+
+    </main>
+
+    <!--==================== MIXITUP ====================-->
+    <script src="js/mixitup.js"></script>
+
+    <!--==================== Swiper ====================-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!--==================== JS ====================-->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
